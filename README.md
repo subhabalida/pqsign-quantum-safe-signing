@@ -1,6 +1,5 @@
 # PQSign: Quantum-Safe File Signing 
-
-Sign a file with ML-DSA-65 and detect any change to it.
+PQSign signs files with ML-DSA, a post-quantum signature standard, and detects any later changes. Includes a size and speed comparison of ML-DSA with RSA and ECDSA, with charts. Built in Python on Google Colab as a learning project.
 
 ## Demo output
 ```
